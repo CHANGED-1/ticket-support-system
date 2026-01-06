@@ -251,9 +251,9 @@ The system comes with three default accounts:
 
 | Role | Email | Password | Description |
 |------|-------|----------|-------------|
-| Admin | admin@company.com | admin123 | Full system access |
-| IT Staff | support@company.com | admin123 | Ticket management access |
-| Employee | employee@company.com | admin123 | Basic user access |
+| Admin | admin@company.com | password | Full system access |
+| IT Staff | support@company.com | password | Ticket management access |
+| Employee | employee@company.com | password | Basic user access |
 
 **⚠️ CRITICAL SECURITY NOTICE:**
 Change all default passwords immediately after installation!
