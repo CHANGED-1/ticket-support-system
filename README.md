@@ -153,7 +153,7 @@ Detailed analytics and reports showing system performance and IT staff metrics.
 ### Step 1: Download/Clone Project
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/it-support-system.git
+git clone https://github.com/CHANGED-1/ticket-support-system.git
 
 # Navigate to project directory
 cd it-support-system
@@ -799,7 +799,7 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 ```
 MIT License
 
-Copyright (c) 2024 IT Support System
+Copyright (c) 2026 IT Support System
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -827,7 +827,7 @@ SOFTWARE.
 - **Documentation**: Read this README thoroughly
 - **FAQ**: Check the Troubleshooting section
 - **Issues**: Report bugs on GitHub Issues
-- **Email**: support@yourcompany.com
+- **Email**: consult@guloba.com
 
 ### System Requirements Help
 
@@ -894,4 +894,4 @@ Have an idea for a new feature? Open an issue with the "enhancement" label.
 
 **Made with ❤️ for IT Support Teams**
 
-For more information, visit our [documentation](https://docs.yourcompany.com) or contact consult@guloba.com
+<!-- For more information, visit our [documentation](https://docs.yourcompany.com) or contact consult@guloba.com -->
